@@ -1,1 +1,1 @@
-Welcome to the legislatie-just-ro-parser wiki!
+Script pentru descărcarea documentelor relevante în cadastru [aici](Script-Descărcare-Acte).
